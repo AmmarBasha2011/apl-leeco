@@ -1,20 +1,20 @@
 {
-  "name": "leeco",
-  "package": "LeeCo",
-  "version": "1.0.0",
-  "title": "مكتبة leeco — مكتبة leeco للغة APL للغة APL",
-  "description": "مكتبة leeco للغة APL. كلمات عربية للغة APL تلف حزمة leeco.",
-  "entry": "leeco_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "LeeCo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "leeco"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-leeco"
+ "name": "leeco",
+ "package": "LeeCo",
+ "version": "1.0.0",
+ "title": "مكتبة leeco للغة APL",
+ "description": "مكتبة leeco للغة APL. كلمات عربية للغة APL تلف حزمة leeco.",
+ "entry": "leeco_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "LeeCo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "leeco"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-leeco"
 }
