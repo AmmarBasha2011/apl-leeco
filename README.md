@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة leeco للغة APL
 
 مكتبة leeco للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `leeco`.
